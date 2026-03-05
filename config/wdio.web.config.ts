@@ -5,7 +5,7 @@ export const config = {
 
     // Test execution
     specs: [
-        require('path').join(__dirname, '../test/specs/web.simple.spec.ts')
+        require('path').join(__dirname, '../test/specs/**/*.spec.ts')
     ],
     exclude: [
         './test/specs/mobile.simple.spec.ts',

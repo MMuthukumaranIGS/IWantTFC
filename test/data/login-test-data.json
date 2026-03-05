@@ -1,0 +1,64 @@
+{
+  "validCredentials": {
+    "email": "sanitycheck@yopmail.com",
+    "password": "Test1234",
+    "expectedMessage": "GUCCI",
+    "successMessage": "Login successful"
+  },
+  "premiumUserCredentials": {
+    "email": "abhilash584@gmail.com",
+    "password": "Test1234",
+    "subscribeOrrenewText": "A valid subscription is required to view this content. Please subscribe or renew your plan.",
+    "subscribeToWatchBtnText": "Subscribe to watch",
+    "subscribeText":"A valid GMA Pinoy subscription is required to view this content. Please subscribe or renew your plan.",
+    "subscribeBtnText":"Subscribe"
+  },
+  "gmaUserCredentials": {
+    "email": "nadstest01+testidmsmsHK01@gmail.com",
+    "password": "iWanttfc2"
+  },
+  "expectedMessages": {
+    "invalidLogin": "Invalid username or password",
+    "emptyEmailError": "Email is required",
+    "emptyPasswordError": "Password is required",
+    "invalidEmailFormatError": "Invalid email format"
+  },
+  "testScenarios": {
+    "positive": {
+      "description": "Valid login with correct credentials",
+      "email": "test@gmail.com",
+      "password": "Password123",
+      "expectedResult": "Login successful"
+    },
+    "negative": [
+      {
+        "name": "Invalid Credentials",
+        "email": "invalid@example.com",
+        "password": "InvalidPassword",
+        "expectedMessage": "Invalid username or password",
+        "severity": "critical"
+      },
+      {
+        "name": "Empty Email",
+        "email": "",
+        "password": "Password123",
+        "expectedMessage": "Email is required",
+        "severity": "high"
+      },
+      {
+        "name": "Empty Password",
+        "email": "test@gmail.com",
+        "password": "",
+        "expectedMessage": "Password is required",
+        "severity": "high"
+      },
+      {
+        "name": "Invalid Email Format",
+        "email": "invalidemail",
+        "password": "Password123",
+        "expectedMessage": "Invalid email format",
+        "severity": "medium"
+      }
+    ]
+  }
+}

@@ -28,6 +28,17 @@
 			"problemMatcher": [
 				"$tsc"
 			]
+		},
+		{
+			"label": "Run Android Tests",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"test:android"
+			],
+			"isBackground": false,
+			"group": "test"
 		}
 	]
 }

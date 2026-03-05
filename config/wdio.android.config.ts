@@ -5,7 +5,7 @@ export const config = {
 
     // Test execution
     specs: [
-        require('path').join(__dirname, '../test/specs/mobile.simple.spec.ts')
+        require('path').join(__dirname, '../test/specs/sanity.spec.ts')
     ],
     exclude: [
         './test/specs/**/*.web.spec.ts',
@@ -23,7 +23,7 @@ export const config = {
         'appium:deviceName': 'emulator-5554',
         'appium:platformVersion': '16',
         'appium:automationName': 'UiAutomator2',
-        'appium:app': './src/utilities/AEC.apk',
+        'appium:app': './src/utilities/26.02.19-2 (260219022) Android Mobile.apk',
         'appium:noReset': false,
         'appium:fullReset': false,
         'appium:newCommandTimeout': 240,
